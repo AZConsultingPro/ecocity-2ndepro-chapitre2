@@ -1,0 +1,194 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16273e"><title>Lexique Game | ÉcoCity - Chapitre 2</title><style>
+:root{--ink:#193d37;--mut:#405e54;--green:#19664f;--bg:#f7f4ea;--edge:#bbc8bb;--tint:#e1ebdc;--orange:#f7c99c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:clamp(18px,1.5vw,23px)/1.46 'Segoe UI',Arial,sans-serif}header{background:var(--ink);color:white;padding:10px max(3vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header b{font-size:1.05em}button,select,a.btn,summary{font:inherit;cursor:pointer}button,a.btn,select{border:1px solid var(--edge);border-radius:9px;background:white;color:var(--ink);padding:.42em .82em;font-size:.88em;text-decoration:none}button:hover,a.btn:hover,summary:hover{background:#edf3e7}button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b35c19;outline-offset:3px}.primary,button.primary:hover{background:var(--green);border-color:var(--green);color:white;font-weight:700}.tools,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tools button,.tools select{font-size:15px;padding:7px 10px}.tools select{max-width:48vw}main,footer{max-width:1230px;margin:auto;padding:clamp(14px,2vw,28px)}.ey{font-size:.76em;letter-spacing:.09em;text-transform:uppercase;color:var(--green);font-weight:750;margin-bottom:5px}h1{font-size:clamp(32px,3.8vw,58px);line-height:1.04;letter-spacing:-.04em;margin:6px 0 14px}h2{font-size:1.23em;line-height:1.16;margin:3px 0 9px}p{margin:7px 0 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}.card,.box,details{background:white;border:1px solid var(--edge);border-radius:14px;padding:16px 20px}.doc .ey{display:flex;justify-content:space-between;gap:8px;font-size:.68em}.doc .ey span{letter-spacing:0;text-transform:none}.doc p{border-bottom:1px solid #e1e6dd;margin:0;padding:6px 0}.doc button{margin-top:11px}.doc:nth-child(2){background:#fffaf0}.note,.task{padding:14px 20px;border-radius:11px;margin:15px 0;background:var(--tint);border-left:6px solid var(--green)}.task{background:#fbe5ca;border-color:#bb6a35}.note p:last-child,.task p:last-child{margin-bottom:0}details{margin:9px 0;padding:9px 14px}summary{font-weight:650}textarea{font:inherit;display:block;width:100%;margin:6px 0 12px;min-height:70px;padding:10px;border:1px solid #8da496;border-radius:9px}footer{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--edge);padding-top:15px}small,.muted{font-size:.8em;color:var(--mut)}.choices button{text-align:left;min-height:70px;font-size:1em}.chosen{outline:3px solid #ad6b25}.correct{background:#dbeddb!important}.wrong{background:#fae4d9!important}.chips button.sel{color:white;background:var(--green)}dialog{border:1px solid var(--edge);border-radius:15px;max-width:min(850px,96vw);max-height:88vh;color:var(--ink);font:inherit}dialog::backdrop{background:#12372da8}dialog header{position:sticky;top:0;border-radius:10px}dialog section{padding:14px}.draw{display:grid;grid-template-columns:1fr 200px 1fr;gap:9px 14px;align-items:center;margin:18px 0}.wheel{width:148px;aspect-ratio:1;justify-self:center;grid-column:2;grid-row:1/span 12;border-radius:50%;border:7px solid white;outline:2px solid #95aca0;background:conic-gradient(#facf9f 0 25%,#cbdceb 25% 50%,#a9d9ca 50% 75%,#dce7bc 75%);display:grid;grid-template-columns:1fr 1fr;place-items:center;font-weight:800;font-size:1.15em;transform:rotate(-6deg)}.spin{animation:spin .65s ease-out}@keyframes spin{from{transform:rotate(-366deg)}to{transform:rotate(-6deg)}}.team{background:white;border:1px solid var(--edge);border-radius:9px;padding:7px 12px}.team b,.team span{display:block}.team b{font-size:.72em;color:var(--green)}fieldset{margin:13px 0;border:1px solid var(--edge);border-radius:12px;background:white}legend{font-weight:700}label.choice{display:block;padding:5px;cursor:pointer}input[type=radio]{width:18px;height:18px;vertical-align:middle}.feedback{background:#e5eee1;padding:10px}.word{font-size:inherit;text-decoration:underline dotted;padding:0 .1em;background:transparent;border:0}.navprog{font-size:.78em}.compact{font-size:.9em}.rail{height:4px;background:#d3ddcf}.rail i{background:#d49355;display:block;height:100%}a{color:var(--green)}[hidden]{display:none!important}@media(max-width:760px){.grid{grid-template-columns:1fr}.draw{grid-template-columns:1fr 68px 1fr;gap:5px}.wheel{width:64px;font-size:13px;border-width:3px}.team{font-size:14px}.tools{gap:5px}.tools button{font-size:13px}main,footer{padding:14px}.doc{padding:13px}.topname{font-size:16px}}@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+
+button.word{background:#ffedb7;color:#263e2d;border-radius:4px;text-decoration:underline dotted #795a1b;text-underline-offset:3px;padding:0 .13em;font-size:inherit}.tools #launchGame{background:#ffdd95;color:#1a3c2b;font-weight:750}#gameDialog{width:min(1180px,96vw);max-width:96vw;padding:0;background:var(--bg)}#gameDialog>header{border-radius:0;z-index:1}#gameBody{padding:clamp(16px,3vw,36px)}#gameBody h2{font-size:clamp(24px,2.6vw,40px)}.gx-fields,.gx-cards,.gx-check{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:12px;margin:14px 0}.gx-fields label{font-size:.82em;color:var(--mut);font-weight:650}.gx-fields input,.gx-fields select{display:block;width:100%;padding:8px;border:1px solid var(--edge);border-radius:8px;font:inherit;background:white;color:var(--ink);margin-top:4px}.gx-cards article{border:1px solid var(--edge);background:white;border-radius:14px;padding:14px;overflow-wrap:anywhere}.gx-cards b,.gx-cards small,.gx-cards strong{display:block}.gx-cards strong{font-size:1.5em}.gx-cards p{font-size:.9em}.gx-draw{display:flex;gap:24px;align-items:center;background:var(--tint);padding:22px;border-radius:16px;margin:15px 0}.gx-wheel{width:110px;aspect-ratio:1;flex-shrink:0;display:grid;place-items:center;font-size:38px;border:5px solid white;outline:2px solid #97afa4;border-radius:50%;background:repeating-conic-gradient(#ffd69b 0 45deg,#b3d7bb 45deg 90deg,#c6d9ec 90deg 135deg,#edb79f 135deg 180deg)}.spinning{animation:turnWheel .85s ease-out}@keyframes turnWheel{from{transform:rotate(-720deg)}to{transform:rotate(0)}}@media(max-width:650px){.gx-draw{gap:12px;padding:12px}.gx-wheel{width:58px}.gx-fields.names{grid-template-columns:1fr 1fr}}@media(prefers-reduced-motion:reduce){.spinning{animation:none}}
+.pupil{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:8px 0}.pupil label{font-size:.82em}.pupil input[maxlength],.pupil select{display:block;font:inherit;padding:8px;background:white;border:1px solid var(--edge);border-radius:8px}.names label{display:block}:root{--ink:#30233f;--mut:#63586f;--green:#7547af;--bg:#faf8fd;--edge:#d9cfe4;--tint:#efe8fa;--orange:#ffd9b2}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(17px,1.35vw,21px)}body>header{background:#7652a4;padding-top:14px;padding-bottom:14px}dialog header{background:#73509b;z-index:2}dialog::backdrop{background:#251735a8}button:hover,a.btn:hover,summary:hover{background:#eee7f7}button.word,button.word:hover{background:#eee2ff;color:#4f2d77;text-decoration-color:#916bb7}.tools #launchGame{background:#ffdaaf;color:#4e2b37}.rail{background:#e8def1}.rail i{background:#b88adb}.hero{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(18px,5vw,75px);align-items:center;background:#eee4fc;border:1px solid #d5c0e9;border-radius:22px;padding:clamp(20px,4vw,55px);margin:8px 0 20px}.hero h1{font-family:Georgia,serif;line-height:1.05;font-weight:500;font-size:clamp(35px,4vw,62px);margin:14px 0 16px}.hero aside{padding:23px;background:#fffcf7;border-top:6px solid #9162bf;box-shadow:0 8px 22px #48355119;border-radius:4px 4px 14px 14px}.hero aside h2{font-family:Georgia,serif;font-size:1.5em}.ticketline{display:flex;justify-content:space-between;padding:6px 0;border-top:1px dashed var(--edge);font-size:.85em}.casegrid,.wall{display:grid;grid-template-columns:1fr 1fr;gap:15px}.casecard,.wall article,.casehead{padding:clamp(15px,2vw,25px);border:1px solid var(--edge);border-radius:15px;background:white}.casecard,.wall article{border-top:5px solid #a77cd0}.casecard:nth-child(2n),.wall article:nth-child(2n){border-top-color:#d58c61}.casehead{background:var(--tint);margin:16px 0}.casehead h2{font:600 clamp(25px,3.3vw,43px)/1.15 Georgia,serif}.correct,.feedback{background:#e9ddfb!important}.rail,.feedback{color:var(--ink)}.chosen{outline:3px solid #9c6ac5}.resource{display:block;width:fit-content;padding:7px 0;color:#643799;font-weight:600}.wheel,.gx-wheel{outline-color:#bd9ad2;background:conic-gradient(#dabaf4 0 25%,#ffd7b5 25% 50%,#cabaf6 50% 75%,#f4bada 75%)}.task{background:#fff0df;border-color:#d18b58}.casegrid,.actions{margin:12px 0}.tools{margin:0}#dialog:has(.wall){width:min(1450px,98vw);max-width:98vw;padding:0}#dialog:has(.wall) article p{margin-bottom:6px}.wall article button{margin-top:7px;font-size:.72em}.walltools{display:flex;justify-content:space-between;align-items:center;gap:10px}h1{max-width:1000px}label:has(textarea){display:block;font-weight:600}textarea{border-color:#bca8cf}.school{color:var(--mut);font-size:.73em;text-align:center;padding:12px}.doc p{border-color:var(--edge)}.gx-draw{color:var(--ink)}@media(max-width:700px){.hero,.casegrid,.wall{grid-template-columns:1fr}.hero aside{padding:14px}.walltools{display:block}.tools select{max-width:100%}dialog{max-width:96vw}.hero h1{letter-spacing:-.035em}}
+#clock{display:flex;gap:9px 16px;align-items:center;flex-wrap:wrap;padding:8px max(3vw,14px);background:#f0e8fa;font-size:16px;border-bottom:1px solid var(--edge);font-variant-numeric:tabular-nums}#clock strong{font-size:1.2em}#clock details{position:relative;margin:0;padding:3px 8px}#clock details div{padding:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}#clock input{width:58px}#clock.elapsed{background:#ffdea9}.formcard{background:white;border:1px solid var(--edge);border-radius:14px;margin:12px 0;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:12px}.formcard img{max-width:28%;height:auto}.option-key{background:white;border:1px solid var(--edge);padding:12px;border-radius:10px}.option-key b{padding-right:8px}.ballot{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.ballot button[aria-pressed=true]{background:#7547af;color:white}.gx-cards button:disabled,button:disabled{opacity:.55;cursor:default}.gx-cards small{margin:4px 0}.formcard .primary{display:inline-block;color:white;background:#7547af}#clock:has(#clockAlarm:empty) #clockAlarm{display:none}@media(max-width:650px){#clock{font-size:14px;gap:5px 10px}#clockLabel{width:100%}.formcard{padding:12px}}
+:root{--green:#aa3609;--ink:#35251c;--edge:#e2d1c3;--tint:#fff0e2;--bg:#fffaf4}.shell-game{max-width:1120px;margin:auto;padding:clamp(14px,3vw,32px)}body>header{background:#fff;border-bottom:3px solid #dd5717;color:var(--ink)}.brandmark{height:38px;width:125px;object-fit:contain}.primary,.formcard .primary,.ballot button[aria-pressed=true]{background:#aa3609;color:white}.correct{background:#ffe0b8!important}.gx-wheel{background:conic-gradient(#f9a257 0 25%,#fff2cd 25% 50%,#ffca99 50% 75%,#f57e53 75%)}#clock{background:#fff0df}.ey{color:#8c350d}.gx-fields label{color:#594134}.formcard{display:flex}.primary:hover{background:#872b09}a.btn{display:inline-block}
+
+:root{--ink:#16273e;--mut:#4d5e72;--green:#08777d;--bg:#f6f3ec;--edge:#d5e0e5;--tint:#e4f8f6;--orange:#ff8b67}body{background:linear-gradient(135deg,#dceff0,var(--bg) 58%,#ffe9df)}body>header{background:#16273e;color:white;border-bottom:6px solid #ff8b67}body>header b{color:#66ddd3}header .btn{color:#16273e}button.primary,.primary:hover{background:#ff8b67;color:#16273e;border-color:#ff8b67}button:hover,a.btn:hover{background:#e4f8f6}.correct,.feedback{background:#d5f1e9!important}.gx-wheel{background:conic-gradient(#66ddd3 0 25%,#ffcf57 25% 50%,#ff8b67 50% 75%,#b4a0dd 75%)}.ey{color:#08777d}.gx-fields label{color:#4d5e72}.ballot button[aria-pressed=true]{background:#08777d;color:white}.option-key{background:white;border:1px solid #d5e0e5;padding:14px;border-radius:12px}.option-key b{display:inline-grid;place-items:center;border-radius:8px;background:#16273e;color:white;width:1.8em;height:1.8em;padding:0;margin-right:8px}.gx-cards{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}.gx-cards button{min-height:44px}footer{display:block;text-align:center;font-size:14px}.muted{font-size:.82em}h1{font-size:clamp(32px,5vw,60px)}.gx-fields input:focus-visible{outline:3px solid #08777d}#fpclock #clock{background:#e4f8f6!important}.formcard a{font-size:1em}.gx-fields input{min-width:0}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #08777d;outline-offset:3px}
+</style></head><body><header><b>ÉcoCity · Lexique Game · 2nde Pro</b><div class="actions"><a class="btn" href="index.html">Retour à ÉcoCity</a><button onclick="showForms(false)">Google Forms</button><button id="full">Plein écran</button></div></header><div id="fpclock"></div><main class="shell-game" id="gameBody"></main><footer>Économie-Droit · 2nde Pro · Chapitre 2 : Les échanges entre les agents · A.Zeboudj</footer><script>
+'use strict';
+const $=id=>document.getElementById(id),L='ABCD',s={draw:[]},D={cases:[]};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const para=t=>'<p>'+esc(t)+'</p>',B=(t,fn,cl='')=>'<button type="button" class="'+cl+'" onclick="'+fn+'">'+t+'</button>',details=(t,b)=>'<details><summary>'+t+'</summary>'+b+'</details>',box=(t,b)=>'<div class="note" role="status"><h2>'+t+'</h2>'+b+'</div>',zone=$('gameBody');
+const BANK=[
+['Agent économique','La mairie, une banque et une personne seule prennent des décisions pour organiser leurs activités. Quel terme les désigne tous ?', ['Des entreprises','Des agents économiques','Des ménages','Des administrations publiques'],1,'Un agent économique prend des décisions économiques. Une banque et une mairie sont des agents, sans être des ménages.'],
+['Ménage','Nora vit seule et achète ses courses pour son logement. Comment la classer dans cet échange ?', ['Entreprise, car elle dépense un revenu','Administration, car elle utilise des services publics','Ménage, même si elle vit seule','Institution financière, car elle a un compte'],2,'Un ménage peut être constitué d’une personne seule. C’est ici son rôle de consommatrice qui est étudié.'],
+['Entreprise','Un atelier répare des vélos pour les vendre à des clients. Quelle est sa fonction principale dans cette situation ?', ['Produire pour vendre','Consommer pour son foyer','Accorder des prêts aux ménages','Organiser des services publics'],0,'L’atelier produit des biens ou services pour les vendre. Une entreprise peut vendre une prestation, pas seulement un objet.'],
+['Institution financière','Une banque accorde un prêt pour équiper District Live. Quel rôle joue-t-elle ici ?', ['Consommer le concert','Fournir le travail technique','Administrer la salle municipale','Financer le projet'],3,'La banque fournit ici un service financier. Elle ne produit pas la prestation de sonorisation.'],
+['Administration publique','La mairie met une salle municipale à disposition des habitants. Dans quelle catégorie la classer ?', ['Ménage, car des habitants utilisent la salle','Administration publique','Entreprise, car elle possède un bâtiment','Reste du monde, car des touristes peuvent venir'],1,'La mairie est une administration publique. La catégorie ne dépend pas de la seule possession d’un bâtiment.'],
+['Reste du monde','Pour étudier les échanges de l’économie française, un fournisseur installé en Espagne est classé dans quelle catégorie ?', ['Administration publique française','Ménage français','Reste du monde','Entreprise française dès qu’il vend en France'],2,'Le reste du monde regroupe les agents non résidents en relation avec les agents du pays étudié. La nationalité seule ne suffit pas.'],
+['Contrepartie','Une technicienne fournit son travail à District Live. Quelle contrepartie reçoit-elle dans cet échange salarié ?', ['Le salaire','Le prix payé par un spectateur','Une part automatique de l’entreprise','Le matériel qu’elle utilise'],0,'Le salaire rémunère le travail salarié. Les recettes de billetterie et le matériel ne sont pas sa rémunération.'],
+['Marché','Un site permet à des vendeurs de proposer des objets à des acheteurs. Peut-on parler de marché ?', ['Non, sans lieu physique','Seulement si les objets sont neufs','Seulement si une banque vend les objets','Oui, il met en relation offreurs et demandeurs'],3,'Un marché est un ensemble de relations entre offreurs et demandeurs. Il peut fonctionner à distance.'],
+['Marché des biens et services','District Live paie une entreprise indépendante pour louer des enceintes. Quel marché est concerné ?', ['Travail, car une personne installe les enceintes','Biens et services, car une prestation est vendue','Capitaux, car un paiement a lieu','Travail, car la location dure une journée'],1,'Le prestataire vend un service de location. Un paiement ne suffit pas à classer un échange sur le marché des capitaux.'],
+['Marché du travail','Une salle de spectacle embauche Samir et lui verse un salaire. Qui offre le travail au sens économique ?', ['La salle, car elle publie une offre d’emploi','La banque qui paie les salaires','Samir, qui propose ses compétences','Le public qui achète les billets'],2,'Le salarié offre son travail. L’offre d’emploi de l’employeur traduit, au sens économique, une demande de travail.'],
+['Demande de travail','Une entreprise cherche une salariée pour accueillir le public. Au sens économique, que fait-elle ?', ['Elle demande du travail','Elle offre son propre travail','Elle demande un bien matériel','Elle apporte des capitaux à la salariée'],0,'L’employeur demande du travail et verse un salaire. Il ne faut pas confondre offre d’emploi et offre de travail.'],
+['Marché des capitaux','Une entreprise obtient des fonds d’un investisseur contre une participation. Quel échange est réalisé ?', ['Un achat de matériel','Une embauche','Une consommation de service','Un financement sur le marché des capitaux'],3,'L’investisseur apporte des fonds et reçoit une participation. L’achat futur de matériel est une autre opération.'],
+['Flux réel','Une technicienne salariée assure la sonorisation. Quel élément est un flux réel ?', ['Le salaire versé','Le travail fourni','Le virement de la banque','Le prix encaissé au guichet'],1,'Un flux réel peut être du travail ou un service immatériel. Il ne se limite pas aux objets que l’on touche.'],
+['Flux monétaire','Une spectatrice règle 12 € pour entrer au concert. Quel est le flux monétaire ?', ['L’accès au concert reçu','Le travail du personnel','Les 12 € versés à l’organisateur','Le billet comme droit d’accès'],2,'Le flux monétaire est la circulation de l’argent. Le droit d’assister au concert correspond au service obtenu.'],
+['Sens d’un flux','Un magasin verse le salaire à sa vendeuse. Quelle flèche représente ce paiement ?', ['Magasin vers vendeuse : salaire','Vendeuse vers magasin : salaire','Client vers vendeuse : travail','Magasin vers client : salaire'],0,'La flèche part de celui qui verse le salaire et arrive à celle qui le reçoit. Le travail circule dans l’autre sens.'],
+['Circuit économique','Quelle présentation permet de comprendre un circuit économique ?', ['Des noms d’agents sans lien','Deux flèches sans indication','Uniquement les sommes payées','Des agents et des flèches orientées nommant les flux'],3,'Un circuit montre les relations entre agents. Pour lire un flux, il faut son point de départ, son arrivée et ce qui circule.'],
+['Bien','Un élève achète un casque audio, puis paie sa réparation. Quel élément est un bien ?', ['La réparation','Le casque audio','Le conseil du réparateur','La livraison du casque'],1,'Le casque est un produit matériel. La réparation, le conseil et la livraison sont des prestations.'],
+['Service','Une cliente paie un atelier indépendant pour réparer son vélo. Qu’achète-t-elle ?', ['Le travail d’une salariée qu’elle embauche','Une participation dans l’atelier','Un service de réparation','Un prêt destiné au vélo'],2,'Elle achète une prestation. Elle devient cliente du réparateur, pas son employeuse.'],
+['Salaire','Lequel de ces versements est un salaire ?', ['Le paiement d’une salariée par son employeur','Le règlement d’une facture à une société indépendante','Le prêt d’une banque à une entreprise','Le prix d’un billet payé au guichet'],0,'Le salaire rémunère du travail salarié. La facture d’un prestataire rémunère un service vendu, pas un emploi salarié.'],
+['Financement','Une entreprise emprunte 2 000 €, puis achète une enceinte. Quelle opération correspond à l’obtention du financement ?', ['L’utilisation de l’enceinte','La livraison du matériel','Le règlement du vendeur','L’obtention des 2 000 € empruntés'],3,'Obtenir des fonds et utiliser ces fonds sont deux opérations différentes. L’achat relève des biens et services.'],
+['Prêt','Une banque met 2 000 € à disposition d’une entreprise sous forme de prêt. Quelle obligation caractérise cette opération ?', ['Verser un salaire à la banque','Rembourser selon les conditions du prêt','Donner nécessairement une part de l’entreprise','Livrer obligatoirement du matériel à la banque'],1,'Un prêt doit être remboursé. Il ne donne pas automatiquement au prêteur une participation dans l’entreprise.'],
+['Participation','Un investisseur apporte des fonds contre une part de l’entreprise. Que reçoit-il ?', ['Un salaire de technicien','Un service acheté par un ménage','Une participation dans l’entreprise','Un remboursement identique à celui d’un prêt garanti'],2,'L’apport contre une participation diffère d’un prêt. Détenir une part ne signifie pas recevoir un salaire ni un remboursement garanti.'],
+['Production marchande','Un organisateur vend un service d’accès à un concert à un prix économiquement significatif. Comment qualifier cette production ?', ['Marchande, même si le produit est un service','Non marchande, car aucun objet n’est fabriqué','Non marchande, car le public vient se divertir','Marchande seulement si le paiement est en espèces'],0,'Une production marchande peut être un service. La nature matérielle du produit et le moyen de paiement ne sont pas les critères.'],
+['Production non marchande','Un service municipal est fourni gratuitement aux usagers. Quelle affirmation est juste ?', ['Il ne mobilise aucune ressource','Il est marchand dès qu’un salarié y travaille','Il ne constitue pas une production','Il peut être non marchand tout en ayant un coût de production'],3,'Gratuit pour l’usager ne signifie pas sans coût. Les locaux, le matériel et le travail nécessitent des ressources.'],
+['Consommation','Un ménage utilise un abonnement musical pour écouter de la musique. Quelle opération réalise-t-il ?', ['Un financement de type prêt','Une consommation de service','Une production de biens','Une offre de travail'],1,'Le ménage utilise un service pour satisfaire un besoin. Il ne devient ni producteur ni salarié de la plateforme.'],
+['Échange','Un client reçoit un sandwich et verse son prix au commerçant. Comment décrire cet échange ?', ['Un flux d’argent sans contrepartie','Deux flux de travail opposés','Un bien fourni contre un paiement','Un prêt du client au commerçant'],2,'Le commerçant fournit le bien et reçoit son prix. Chaque agent donne quelque chose et reçoit une contrepartie.'],
+['Contrepartie d’un achat','Un ménage paie un billet à District Live. Que lui fournit l’organisateur en contrepartie ?', ['L’accès au concert','Un salaire','Une participation dans l’entreprise','Le remboursement d’un prêt'],0,'L’organisateur fournit un service : assister au concert. Le paiement du ménage n’est ni du travail ni un investissement contre des parts.'],
+['Infographie et unité','Un graphique indique « Billets vendus » : vendredi 50, samedi 80, dimanche 60. Que peut-on affirmer ?', ['Samedi, la recette est de 80 €','Dimanche, les ventes sont maximales','Vendredi, 50 personnes ont été embauchées','Samedi, 80 billets ont été vendus'],3,'L’unité est le nombre de billets, pas les euros ni les emplois. Il faut respecter le titre et l’unité.'],
+['Lire des données','Le nombre de billets passe de 50 vendredi à 80 samedi. Quelle conclusion est justifiée par ces seules données ?', ['Le prix du billet a augmenté','30 billets de plus ont été vendus samedi','La publicité a causé la hausse','Les recettes ont nécessairement augmenté de 30 €'],1,'80 - 50 = 30 billets. Ces valeurs ne renseignent ni le prix ni la cause de la hausse.'],
+['Deux flux liés','Une entreprise vend un vélo à un ménage. Quel couple de flèches décrit la vente et son règlement ?', ['Entreprise vers ménage : prix ; ménage vers entreprise : vélo','Ménage vers entreprise : vélo et prix','Entreprise vers ménage : vélo ; ménage vers entreprise : prix','Entreprise vers ménage : salaire ; ménage vers entreprise : travail'],2,'Le vélo va du vendeur à l’acheteur, l’argent dans l’autre sens. Le salaire et le travail décrivent un autre échange.']
+];
+
+const gameParts=['Les agents économiques','Les échanges et les marchés','Les flux, le circuit et les données'];
+const rounds=BANK.map((q,i)=>[i<6?0:[12,13,14,15,27,28,29].includes(i)?2:1,q[0],q[1],q[2],[q[3]],q[4]]);
+const formCards=[
+'<article class="formcard"><div><h2>Quiz A : Identifier les échanges</h2><p>Validation individuelle. Après l’envoi, cliquez sur « Afficher le score » pour consulter le corrigé.</p><a class="btn primary" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLScHzxae5MXi1YsPKwJpyHVZzZfW533VoGiV69S5ZPIIoVaOSw/viewform">Ouvrir le quiz A</a></div></article>',
+'<article class="formcard"><div><h2>Quiz B : Appliquer le circuit économique</h2><p>Utilisez votre nom, votre prénom et votre groupe habituels pour le suivi individuel.</p><a class="btn primary" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLSccnfXeOqTUioOTi2OkAK7OjQPlGGK2MM6bL5neRO9VA-fX0Q/viewform">Ouvrir le quiz B</a></div></article>'
+];
+function shuffled(items){const copy=[...items];for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]]}return copy}
+// Un seul curseur circule entre les équipes, y compris au changement de catégorie.
+function balancedTeams(roster,count){
+ const present=roster.filter(p=>p.present);
+ if(count<2||count>present.length)throw new Error('Prévoyez au moins un élève présent par équipe.');
+ const seats=shuffled(Array.from({length:count},(_,i)=>i)), groups=seats.map(()=>[]);let cursor=0;
+ for(const category of shuffled(['F','G','?'])){
+  for(const person of shuffled(present.filter(p=>p.category===category))){groups[seats[cursor%count]].push(person);cursor++}
+ }
+ return groups.map(shuffled)
+}
+const game={count:2,names:Array.from({length:12},(_,i)=>'Équipe '+(i+1)),roster:[],groups:null,part:-1,phase:'setup',deck:[],round:0,revealed:false,picks:[],awards:[],scores:[],teamOnly:false};
+const action=(label,fn,cl='')=>B(label,fn,cl), namesOfTeam=t=>game.groups[t].map(p=>esc(p.name)).join(' · ');
+function groupCards(){return '<div class="gx-cards">'+game.groups.map((g,t)=>'<article><b>'+esc(game.names[t])+'</b><small>'+g.length+' élèves</small><p>'+namesOfTeam(t)+'</p></article>').join('')+'</div>'}
+const teamModes={
+ tables:{names:Array.from({length:12},(_,i)=>'Îlot '+(i+1)),count:2},
+ newTeams:{names:Array.from({length:12},(_,i)=>'Équipe '+(i+1)),count:2}
+};
+game.source='tables';
+game.roster=[{name:'',category:'?',present:true}];
+function syncTeams(){
+ const config=teamModes[game.source];
+ game.count=game.source==='tables'?config.count:config.count;
+ game.names=config.names;
+}
+function openGame(){
+ if(game.phase==='setup')syncTeams();
+ paintGame();
+ 
+}
+function setSource(value){game.source=value;syncTeams();paintGame()}
+function teamField(label,input){return '<label>'+label+input+'</label>'}
+function options(values,current){return values.map(([v,t])=>'<option value="'+v+'" '+(String(v)===String(current)?'selected':'')+'>'+esc(t)+'</option>').join('')}
+function setupGame(){
+ syncTeams();
+ const tables=game.source==='tables';
+ const choose='<div class="gx-fields">'+teamField('Avec quelles équipes joue-t-on ?', '<select onchange="setSource(this.value)">'+options([['tables','Reprendre les îlots de la séance'],['newTeams','Créer des équipes pour cette partie']],game.source)+'</select>')+
+ teamField('Notions à réviser','<select onchange="game.part=+this.value;paintGame()">'+options([[-1,'Tout le cours'],...gameParts.map((p,i)=>[i,'Partie '+(i+1)+' · '+p])],game.part)+'</select>')+'</div>';
+ const number=teamField('Nombre d’équipes','<select onchange="teamModes[game.source].count=+this.value;game.groups=null;paintGame()">'+options(Array.from({length:11},(_,i)=>[i+2,String(i+2)]),game.count)+'</select>');
+ const labels=game.names.slice(0,game.count).map((n,i)=>teamField((tables?'Îlot ':'Équipe ')+(i+1),'<input maxlength="32" value="'+esc(n)+'" oninput="game.names['+i+']=this.value" onblur="this.value=cleanTeamName('+i+')">')+(tables&&Number.isInteger(s.draw[i])?'<small>'+L[s.draw[i]]+' · '+D.cases[s.draw[i]].name+'</small>':'')).map(x=>'<div>'+x+'</div>').join('');
+ return '<p class="ey">Économie-Droit · 2nde Pro · Chapitre 2</p><h1>Lexique Game</h1><h2>Les échanges entre les agents</h2><p>Chaque équipe réfléchit à la même question. Saisissez puis figez toutes les réponses avant de révéler le corrigé.</p><p class="muted">Scores collectifs conservés dans cet onglet uniquement, distincts du suivi individuel Google Sheets.</p><h2>Préparer les équipes</h2>' +choose+gameLength()+number+'<div class="gx-fields names">'+labels+'</div>'+(tables?'':rosterView())+'<div class="actions">'+ action(tables?'Jouer avec les îlots': 'Jouer avec ces équipes','startGame()','primary')+'</div>'
+}
+function cleanTeamName(i){return game.names[i]=game.names[i].trim()||((game.source==='tables'?'Îlot ':'Équipe ')+(i+1))}
+function rosterView(){
+ const rows=game.roster.map((p,i)=>'<div class="pupil">'+teamField('Prénom','<input aria-label="Prénom '+(i+1)+'" maxlength="70" value="'+esc(p.name)+'" oninput="setPupil('+i+',\'name\',this.value)" onkeydown="if(event.key===\'Enter\'){event.preventDefault();addPupil()}">')+
+ teamField('Catégorie','<select aria-label="Catégorie '+(i+1)+'" onchange="setPupil('+i+',\'category\',this.value)">'+options([['?','Non renseigné'],['F','Fille'],['G','Garçon']],p.category)+'</select>')+
+ '<label><input type="checkbox" '+(p.present?'checked':'')+' onchange="setPupil('+i+',\'present\',this.checked)"> Présent</label>'+action('Retirer','removePupil('+i+')')+'</div>').join('');
+ return '<h3>Élèves de la partie</h3>'+rows+action('Ajouter un élève','addPupil()')+'<div class="gx-draw"><div class="gx-wheel" aria-hidden="true">✦</div><div><h2>Roulette des équipes</h2><p>La roulette répartit les présents en équilibrant les effectifs par catégorie.</p>'+action('Tirer les équipes','spinTeams()','primary')+'</div></div><p id="gameNotice" role="status"></p><div id="gameGroups">'+(game.groups?groupCards():'')+'</div>'
+}
+function setPupil(i,key,value){game.roster[i][key]=value;game.groups=null;$('gameGroups').innerHTML='';$('gameNotice').textContent=''}
+function addPupil(){game.roster.push({name:'',category:'?',present:true});paintGame();zone.querySelectorAll('.pupil input[maxlength]')[game.roster.length-1].focus()}
+function removePupil(i){game.roster.splice(i,1);game.groups=null;if(!game.roster.length){addPupil();return}paintGame()}
+function spinTeams(){
+ const roster=game.roster.filter(p=>p.name.trim()&&p.present);
+ if(roster.length<game.count){$('gameNotice').textContent='Ajoutez au moins un élève présent par équipe ou réduisez le nombre d’équipes.';return false}
+ game.groups=balancedTeams(roster,game.count);paintGame();zone.querySelector('.gx-wheel').classList.add('spinning');$('gameNotice').textContent='Tirage terminé · '+roster.length+' élèves présents.';return true
+}
+const eligible=()=>rounds.map((_,i)=>i).filter(i=>game.part===-1||rounds[i][0]===game.part);
+game.length=10;
+function gameLength(){
+ const available=eligible().length; const counts=[6,10,20,30].filter(n=>n<=available);
+ if(!counts.includes(game.length))game.length=6;
+ return teamField('Questions par partie','<select onchange="game.length=Number(this.value)">'+options(counts.map(n=>[n,n+' questions']),game.length)+'</select>');
+}
+function startGame(){
+ if(game.source==='newTeams'&&!game.groups&&!spinTeams())return;
+ for(let i=0;i<game.count;i++)cleanTeamName(i);
+ const pool=eligible();
+ const piles=gameParts.map((_,j)=>shuffled(pool.filter(i=>rounds[i][0]===j))); const deck=[]; while(deck.length<Math.min(game.length,pool.length)){for(const j of shuffled([0,1,2])){if(piles[j].length&&deck.length<game.length)deck.push(piles[j].pop())}} game.deck=shuffled(deck);
+ game.scores=Array(game.count).fill(0);game.round=0;game.phase='play';game.history=[];prepareRound();
+}
+function prepareRound(){
+ game.revealed=false;game.ballots=Array.from({length:game.count},()=>({picks:[],locked:false}));paintGame();
+}
+function togglePick(t,i){
+ const b=game.ballots[t],keys=rounds[game.deck[game.round]][4];
+ if(b.locked||game.revealed)return;
+ if(keys.length===1)b.picks=[i];
+ else if(b.picks.includes(i))b.picks=b.picks.filter(v=>v!==i);
+ else if(b.picks.length<keys.length)b.picks.push(i);
+ paintGame();
+}
+function lockVote(t,pass=false){
+ if(game.revealed)return;
+ const b=game.ballots[t];if(b.locked)return;
+ if(pass)b.picks=[];
+ else if(b.picks.length!==rounds[game.deck[game.round]][4].length)return;
+ b.locked=true;paintGame();
+}
+function revealRound(){
+ if(game.revealed||!game.ballots.every(b=>b.locked))return;
+ const keys=rounds[game.deck[game.round]][4];
+ const marks=game.ballots.map(b=>Number(b.picks.length===keys.length&&keys.every(k=>b.picks.includes(k))));
+ game.history.push({question:game.deck[game.round],answers:game.ballots.map(b=>b.picks.slice()),marks});
+ game.scores=game.scores.map((v,i)=>v+marks[i]);game.revealed=true;paintGame();
+}
+const answerLetters=picks=>picks.length?[...picks].sort().map(i=>L[i]).join(' + '):'Passe';
+function playView(){
+ const [part,term,q,opts,keys,why]=rounds[game.deck[game.round]];
+ const labels='<div class="grid choices">'+opts.map((o,i)=>'<div class="option-key '+(game.revealed&&keys.includes(i)?'correct':'')+'"><b>'+L[i]+'</b> '+esc(o)+'</div>').join('')+'</div>';
+ const teamRows=game.ballots.map((b,t)=>{
+  let controls='';
+  if(!game.revealed && !b.locked){
+   controls='<div class="ballot">'+opts.map((_,i)=>'<button type="button" aria-label="'+esc(game.names[t])+' · '+L[i]+'" aria-pressed="'+b.picks.includes(i)+'" onclick="togglePick('+t+','+i+')">'+L[i]+'</button>').join('')+'</div><div class="actions"><button '+(b.picks.length===keys.length?'':'disabled')+' onclick="lockVote('+t+')">Figer</button>'+B('Passe','lockVote('+t+',true)')+'</div>';
+  }else if(!game.revealed) controls=B('Modifier','game.ballots['+t+'].locked=false;paintGame()');
+  const mark=game.revealed?(game.history.at(-1).marks[t]?' · +1 point':' · +0'):'';
+  return '<article><b>'+esc(game.names[t])+'</b><small>'+game.scores[t]+' pt · '+(b.locked?'Réponse figée':'À saisir')+'</small><strong>'+(b.picks.length||b.locked?answerLetters(b.picks):'…')+mark+'</strong>'+controls+'</article>';
+ }).join('');
+ let footer;
+ if(game.revealed){
+  footer=box('Réponse '+answerLetters(keys)+' · '+esc(term),esc(why))+'<div class="actions">'+(game.round+1<game.deck.length?B('Question suivante','game.round++;prepareRound()','primary'):'')+(game.history.length>=6?B('Afficher le classement',"game.phase='end';paintGame()",'primary'):'')+'</div>';
+ }else footer='<button class="primary" '+(game.ballots.every(b=>b.locked)?'':'disabled')+' onclick="revealRound()">Révéler et compter les points</button>';
+ return '<div class="ey">Question '+(game.round+1)+' / '+game.deck.length+' · '+gameParts[part]+'</div><h2>'+esc(q)+'</h2><p>'+keys.length+' choix par équipe. Faites justifier la réponse à l’oral, puis figez-la.</p>'+labels+'<div class="gx-cards">'+teamRows+'</div>'+footer;
+}
+function endView(){
+ const ranking=game.names.slice(0,game.count).map((name,i)=>({name,score:game.scores[i]})).sort((a,b)=>b.score-a.score);
+ return '<h2>Classement final</h2><div class="gx-cards">'+ranking.map(({name,score})=>'<article><small>Rang '+(1+ranking.filter(r=>r.score>score).length)+'</small><b>'+esc(name)+'</b><strong>'+score+' / '+game.history.length+'</strong></article>').join('')+'</div>'+
+ B('Passer au Google Form individuel','showForms(true)','primary')+
+ details('Revoir les réponses des équipes',game.history.map((h,j)=>'<h3>'+ (j+1)+'. '+esc(rounds[h.question][2])+'</h3>'+para('Réponse attendue · '+answerLetters(rounds[h.question][4])+' : '+rounds[h.question][3][rounds[h.question][4][0]])+para(rounds[h.question][5])+h.answers.map((a,t)=>para(game.names[t]+' · '+answerLetters(a)+' · +'+h.marks[t])).join('')).join(''))+B('Préparer une nouvelle partie',"game.phase='setup';paintGame()");
+}
+const gameCache='ecocity-c2-lexique-game-v1';
+function paintGame(){
+ zone.innerHTML=game.phase==='setup'?setupGame():game.phase==='play'?playView():endView();
+ try{
+  if(game.phase==='setup')sessionStorage.removeItem(gameCache);
+  else {const {phase,deck,round,count,names,scores,history,ballots,revealed,source,part,length}=game;
+   sessionStorage.setItem(gameCache,JSON.stringify({phase,deck,round,count,names:names.slice(),scores,history,ballots,revealed,source,part,length}));}
+ }catch{}
+}
+try{
+ const g=JSON.parse(sessionStorage.getItem(gameCache));
+ if(g&&['play','end'].includes(g.phase)&&Array.isArray(g.deck)&&g.deck.every(i=>rounds[i])&&g.deck[g.round]!=null&&g.ballots?.length===g.count&&g.history?.length<=g.deck.length)Object.assign(game,g);
+}catch{}
+
+let formsOpen=false;
+function showForms(targeted){formsOpen=true;zone.innerHTML='<div class="ey">Validation individuelle</div><h1>Google Forms</h1>'+formCards.join('')+B('Revenir au jeu','formsOpen=false;paintGame()');window.scrollTo(0,0);}
+if(new URLSearchParams(location.search).has('forms'))showForms(false);else paintGame();
+
+$('full').addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('full').textContent='Plein écran indisponible'}});
+</script><script src="chrono-ecocity.js"></script></body></html>
